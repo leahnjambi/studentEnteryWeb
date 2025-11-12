@@ -1,0 +1,24 @@
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f9f0;
+      margin: 0;
+      padding: 0;
+      color: #2e4d2e;
+}
+table {
+      width: 50%;
+      border-collapse: collapse;
+      margin-top: 20px;
+}
+th, td {
+      border: 1px solid #aaa;
+      padding: 8px;
+      text-align: center;
+}
+th {
+      background-color: #f2f2f2;
+}
+#average {
+      margin-top: 20px;
+      font-weight: bold;
+}
